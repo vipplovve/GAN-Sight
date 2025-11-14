@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 13
+  Generator Loss      : 12.4925
+  Discriminator Loss  : 0.2298
+  FID Score           : 63.1429
+  Inception Score     : 1.0446 +/- 0.0059
+

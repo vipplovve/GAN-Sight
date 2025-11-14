@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 45
+  Generator Loss      : 14.4604
+  Discriminator Loss  : 0.1076
+  FID Score           : 57.1545
+  Inception Score     : 1.0481 +/- 0.0078
+

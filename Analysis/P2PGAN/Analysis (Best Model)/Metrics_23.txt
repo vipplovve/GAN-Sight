@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 23
+  Generator Loss      : 13.5133
+  Discriminator Loss  : 0.1467
+  FID Score           : 66.2818
+  Inception Score     : 1.0514 +/- 0.0111
+

@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 58
+  Generator Loss      : 14.9191
+  Discriminator Loss  : 0.0996
+  FID Score           : 60.5783
+  Inception Score     : 1.0478 +/- 0.0087
+

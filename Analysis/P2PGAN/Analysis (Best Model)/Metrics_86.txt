@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 86
+  Generator Loss      : 14.6111
+  Discriminator Loss  : 0.0973
+  FID Score           : 60.1643
+  Inception Score     : 1.0539 +/- 0.0170
+

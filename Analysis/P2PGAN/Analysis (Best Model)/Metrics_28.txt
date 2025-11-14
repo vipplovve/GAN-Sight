@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 28
+  Generator Loss      : 13.7316
+  Discriminator Loss  : 0.1350
+  FID Score           : 62.0176
+  Inception Score     : 1.0466 +/- 0.0110
+

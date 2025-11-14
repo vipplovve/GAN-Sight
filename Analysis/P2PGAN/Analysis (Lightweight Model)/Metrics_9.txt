@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 9
+  Generator Loss      : 13.6241
+  Discriminator Loss  : 0.3177
+  FID Score           : 144.5175
+  Inception Score     : 1.0474 +/- 0.0044
+

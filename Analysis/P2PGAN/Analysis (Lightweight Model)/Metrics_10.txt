@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 10
+  Generator Loss      : 13.1344
+  Discriminator Loss  : 0.3242
+  FID Score           : 144.8307
+  Inception Score     : 1.0457 +/- 0.0049
+

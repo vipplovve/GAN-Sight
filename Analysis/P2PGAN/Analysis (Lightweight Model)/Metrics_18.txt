@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 18
+  Generator Loss      : 10.8539
+  Discriminator Loss  : 0.3241
+  FID Score           : 101.1425
+  Inception Score     : 1.0434 +/- 0.0057
+

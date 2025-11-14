@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 35
+  Generator Loss      : 13.8386
+  Discriminator Loss  : 0.1241
+  FID Score           : 61.9923
+  Inception Score     : 1.0500 +/- 0.0087
+

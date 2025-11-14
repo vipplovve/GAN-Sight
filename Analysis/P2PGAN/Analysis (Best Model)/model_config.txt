@@ -1,0 +1,9 @@
+Pix2Pix GAN Model Configuration
+Device: cuda
+Epochs: 200
+Batch Size: 1
+Learning Rate: 0.0002
+Checkpoint Interval: 10
+Training Data Directory: Training
+Validation Data Directory: Validation
+Load Model: False

@@ -1,0 +1,14 @@
+--- Anomaly Classification Report ---
+ROC-AUC Score: 0.8713
+Classification Threshold (Dynamic): 196.7419
+Accuracy Score: 0.8136
+
+--- Confusion Matrix ---
+Prediction: | Normal (0) | Abnormal (1)
+-----------|------------|-------------
+True (0, Normal): | 183 | 21
+True (1, Abnormal): | 56 | 153
+
+--- Anomaly Score Summary ---
+Mean Anomaly Score (Normal): 100.8592
+Mean Anomaly Score (Abnormal): 292.6245

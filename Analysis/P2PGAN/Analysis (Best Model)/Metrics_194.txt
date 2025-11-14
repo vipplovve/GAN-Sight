@@ -1,0 +1,7 @@
+
+[Metrics] Epoch 194
+  Generator Loss      : 15.8243
+  Discriminator Loss  : 0.0705
+  FID Score           : 64.0139
+  Inception Score     : 1.0443 +/- 0.0046
+

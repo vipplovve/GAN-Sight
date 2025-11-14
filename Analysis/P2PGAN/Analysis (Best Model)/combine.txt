@@ -1,0 +1,1400 @@
+
+[Metrics] Epoch 100
+  Generator Loss      : 14.8384
+  Discriminator Loss  : 0.0919
+  FID Score           : 59.3544
+  Inception Score     : 1.0489 +/- 0.0110
+
+
+[Metrics] Epoch 101
+  Generator Loss      : 14.8465
+  Discriminator Loss  : 0.0917
+  FID Score           : 65.2962
+  Inception Score     : 1.0527 +/- 0.0237
+
+
+[Metrics] Epoch 102
+  Generator Loss      : 14.9717
+  Discriminator Loss  : 0.0912
+  FID Score           : 65.8076
+  Inception Score     : 1.0511 +/- 0.0122
+
+
+[Metrics] Epoch 103
+  Generator Loss      : 14.9110
+  Discriminator Loss  : 0.0920
+  FID Score           : 62.7234
+  Inception Score     : 1.0488 +/- 0.0098
+
+
+[Metrics] Epoch 104
+  Generator Loss      : 14.9346
+  Discriminator Loss  : 0.0908
+  FID Score           : 57.8636
+  Inception Score     : 1.0468 +/- 0.0074
+
+
+[Metrics] Epoch 105
+  Generator Loss      : 14.9745
+  Discriminator Loss  : 0.0904
+  FID Score           : 63.4125
+  Inception Score     : 1.0490 +/- 0.0119
+
+
+[Metrics] Epoch 106
+  Generator Loss      : 15.0754
+  Discriminator Loss  : 0.0891
+  FID Score           : 65.1759
+  Inception Score     : 1.0429 +/- 0.0074
+
+
+[Metrics] Epoch 107
+  Generator Loss      : 14.7962
+  Discriminator Loss  : 0.0920
+  FID Score           : 63.6652
+  Inception Score     : 1.0465 +/- 0.0085
+
+
+[Metrics] Epoch 108
+  Generator Loss      : 14.7997
+  Discriminator Loss  : 0.0912
+  FID Score           : 60.3387
+  Inception Score     : 1.0470 +/- 0.0103
+
+
+[Metrics] Epoch 109
+  Generator Loss      : 14.8398
+  Discriminator Loss  : 0.0917
+  FID Score           : 61.2718
+  Inception Score     : 1.0441 +/- 0.0063
+
+
+[Metrics] Epoch 10
+  Generator Loss      : 12.4016
+  Discriminator Loss  : 0.2843
+  FID Score           : 61.1888
+  Inception Score     : 1.0452 +/- 0.0076
+
+
+[Metrics] Epoch 110
+  Generator Loss      : 14.8612
+  Discriminator Loss  : 0.0910
+  FID Score           : 62.2567
+  Inception Score     : 1.0465 +/- 0.0086
+
+
+[Metrics] Epoch 111
+  Generator Loss      : 14.8924
+  Discriminator Loss  : 0.0893
+  FID Score           : 61.5983
+  Inception Score     : 1.0464 +/- 0.0070
+
+
+[Metrics] Epoch 112
+  Generator Loss      : 14.8685
+  Discriminator Loss  : 0.0898
+  FID Score           : 61.5895
+  Inception Score     : 1.0454 +/- 0.0076
+
+
+[Metrics] Epoch 113
+  Generator Loss      : 14.9589
+  Discriminator Loss  : 0.0902
+  FID Score           : 64.2017
+  Inception Score     : 1.0526 +/- 0.0147
+
+
+[Metrics] Epoch 114
+  Generator Loss      : 14.9281
+  Discriminator Loss  : 0.0896
+  FID Score           : 63.9253
+  Inception Score     : 1.0472 +/- 0.0086
+
+
+[Metrics] Epoch 115
+  Generator Loss      : 15.1284
+  Discriminator Loss  : 0.0886
+  FID Score           : 67.1925
+  Inception Score     : 1.0484 +/- 0.0105
+
+
+[Metrics] Epoch 116
+  Generator Loss      : 15.0197
+  Discriminator Loss  : 0.0888
+  FID Score           : 63.4366
+  Inception Score     : 1.0497 +/- 0.0106
+
+
+[Metrics] Epoch 117
+  Generator Loss      : 15.1217
+  Discriminator Loss  : 0.0889
+  FID Score           : 64.8635
+  Inception Score     : 1.0466 +/- 0.0050
+
+
+[Metrics] Epoch 118
+  Generator Loss      : 14.9397
+  Discriminator Loss  : 0.0883
+  FID Score           : 63.0376
+  Inception Score     : 1.0475 +/- 0.0058
+
+
+[Metrics] Epoch 119
+  Generator Loss      : 15.0271
+  Discriminator Loss  : 0.0883
+  FID Score           : 64.4058
+  Inception Score     : 1.0501 +/- 0.0071
+
+
+[Metrics] Epoch 11
+  Generator Loss      : 12.2903
+  Discriminator Loss  : 0.2747
+  FID Score           : 62.5369
+  Inception Score     : 1.0467 +/- 0.0043
+
+
+[Metrics] Epoch 120
+  Generator Loss      : 15.1154
+  Discriminator Loss  : 0.0874
+  FID Score           : 62.1240
+  Inception Score     : 1.0504 +/- 0.0119
+
+
+[Metrics] Epoch 121
+  Generator Loss      : 15.0594
+  Discriminator Loss  : 0.0878
+  FID Score           : 63.3483
+  Inception Score     : 1.0514 +/- 0.0109
+
+
+[Metrics] Epoch 122
+  Generator Loss      : 15.2217
+  Discriminator Loss  : 0.0867
+  FID Score           : 67.1084
+  Inception Score     : 1.0461 +/- 0.0071
+
+
+[Metrics] Epoch 123
+  Generator Loss      : 15.1314
+  Discriminator Loss  : 0.0852
+  FID Score           : 63.7880
+  Inception Score     : 1.0457 +/- 0.0074
+
+
+[Metrics] Epoch 124
+  Generator Loss      : 15.2562
+  Discriminator Loss  : 0.0863
+  FID Score           : 60.4758
+  Inception Score     : 1.0463 +/- 0.0078
+
+
+[Metrics] Epoch 125
+  Generator Loss      : 14.9652
+  Discriminator Loss  : 0.0864
+  FID Score           : 65.1242
+  Inception Score     : 1.0458 +/- 0.0073
+
+
+[Metrics] Epoch 126
+  Generator Loss      : 15.0605
+  Discriminator Loss  : 0.0883
+  FID Score           : 60.6512
+  Inception Score     : 1.0476 +/- 0.0072
+
+
+[Metrics] Epoch 127
+  Generator Loss      : 15.0568
+  Discriminator Loss  : 0.0869
+  FID Score           : 60.5073
+  Inception Score     : 1.0469 +/- 0.0074
+
+
+[Metrics] Epoch 128
+  Generator Loss      : 14.9962
+  Discriminator Loss  : 0.0876
+  FID Score           : 65.5979
+  Inception Score     : 1.0459 +/- 0.0055
+
+
+[Metrics] Epoch 129
+  Generator Loss      : 15.0714
+  Discriminator Loss  : 0.0870
+  FID Score           : 63.6189
+  Inception Score     : 1.0478 +/- 0.0099
+
+
+[Metrics] Epoch 12
+  Generator Loss      : 12.4172
+  Discriminator Loss  : 0.2476
+  FID Score           : 62.9829
+  Inception Score     : 1.0475 +/- 0.0086
+
+
+[Metrics] Epoch 130
+  Generator Loss      : 15.0418
+  Discriminator Loss  : 0.0872
+  FID Score           : 60.4861
+  Inception Score     : 1.0503 +/- 0.0086
+
+
+[Metrics] Epoch 131
+  Generator Loss      : 14.9692
+  Discriminator Loss  : 0.0874
+  FID Score           : 62.7847
+  Inception Score     : 1.0508 +/- 0.0124
+
+
+[Metrics] Epoch 132
+  Generator Loss      : 15.1167
+  Discriminator Loss  : 0.0865
+  FID Score           : 66.0538
+  Inception Score     : 1.0500 +/- 0.0110
+
+
+[Metrics] Epoch 133
+  Generator Loss      : 14.9727
+  Discriminator Loss  : 0.0871
+  FID Score           : 63.8053
+  Inception Score     : 1.0513 +/- 0.0086
+
+
+[Metrics] Epoch 134
+  Generator Loss      : 15.0452
+  Discriminator Loss  : 0.0861
+  FID Score           : 62.0330
+  Inception Score     : 1.0456 +/- 0.0067
+
+
+[Metrics] Epoch 135
+  Generator Loss      : 15.0541
+  Discriminator Loss  : 0.0866
+  FID Score           : 64.5229
+  Inception Score     : 1.0498 +/- 0.0066
+
+
+[Metrics] Epoch 136
+  Generator Loss      : 14.9753
+  Discriminator Loss  : 0.0863
+  FID Score           : 59.8202
+  Inception Score     : 1.0466 +/- 0.0073
+
+
+[Metrics] Epoch 137
+  Generator Loss      : 14.9692
+  Discriminator Loss  : 0.0855
+  FID Score           : 63.0483
+  Inception Score     : 1.0511 +/- 0.0067
+
+
+[Metrics] Epoch 138
+  Generator Loss      : 15.0922
+  Discriminator Loss  : 0.0850
+  FID Score           : 65.1479
+  Inception Score     : 1.0492 +/- 0.0077
+
+
+[Metrics] Epoch 139
+  Generator Loss      : 15.1170
+  Discriminator Loss  : 0.0856
+  FID Score           : 64.8491
+  Inception Score     : 1.0490 +/- 0.0040
+
+
+[Metrics] Epoch 13
+  Generator Loss      : 12.4925
+  Discriminator Loss  : 0.2298
+  FID Score           : 63.1429
+  Inception Score     : 1.0446 +/- 0.0059
+
+
+[Metrics] Epoch 140
+  Generator Loss      : 15.1335
+  Discriminator Loss  : 0.0842
+  FID Score           : 64.7961
+  Inception Score     : 1.0493 +/- 0.0090
+
+
+[Metrics] Epoch 141
+  Generator Loss      : 15.0914
+  Discriminator Loss  : 0.0840
+  FID Score           : 58.3219
+  Inception Score     : 1.0463 +/- 0.0085
+
+
+[Metrics] Epoch 142
+  Generator Loss      : 15.0664
+  Discriminator Loss  : 0.0845
+  FID Score           : 59.5662
+  Inception Score     : 1.0509 +/- 0.0099
+
+
+[Metrics] Epoch 143
+  Generator Loss      : 15.0976
+  Discriminator Loss  : 0.0848
+  FID Score           : 62.5883
+  Inception Score     : 1.0484 +/- 0.0124
+
+
+[Metrics] Epoch 144
+  Generator Loss      : 15.1734
+  Discriminator Loss  : 0.0843
+  FID Score           : 68.2627
+  Inception Score     : 1.0505 +/- 0.0078
+
+
+[Metrics] Epoch 145
+  Generator Loss      : 15.2470
+  Discriminator Loss  : 0.0830
+  FID Score           : 60.4590
+  Inception Score     : 1.0468 +/- 0.0072
+
+
+[Metrics] Epoch 146
+  Generator Loss      : 15.1805
+  Discriminator Loss  : 0.0836
+  FID Score           : 63.5881
+  Inception Score     : 1.0481 +/- 0.0038
+
+
+[Metrics] Epoch 147
+  Generator Loss      : 15.2724
+  Discriminator Loss  : 0.0832
+  FID Score           : 68.2700
+  Inception Score     : 1.0477 +/- 0.0045
+
+
+[Metrics] Epoch 148
+  Generator Loss      : 15.1769
+  Discriminator Loss  : 0.0830
+  FID Score           : 66.8857
+  Inception Score     : 1.0445 +/- 0.0043
+
+
+[Metrics] Epoch 149
+  Generator Loss      : 15.2704
+  Discriminator Loss  : 0.0825
+  FID Score           : 65.2159
+  Inception Score     : 1.0486 +/- 0.0074
+
+
+[Metrics] Epoch 14
+  Generator Loss      : 12.5087
+  Discriminator Loss  : 0.2206
+  FID Score           : 67.6613
+  Inception Score     : 1.0484 +/- 0.0052
+
+
+[Metrics] Epoch 150
+  Generator Loss      : 15.1535
+  Discriminator Loss  : 0.0827
+  FID Score           : 62.5736
+  Inception Score     : 1.0459 +/- 0.0048
+
+
+[Metrics] Epoch 151
+  Generator Loss      : 15.1751
+  Discriminator Loss  : 0.0829
+  FID Score           : 63.1688
+  Inception Score     : 1.0484 +/- 0.0108
+
+
+[Metrics] Epoch 152
+  Generator Loss      : 15.2502
+  Discriminator Loss  : 0.0815
+  FID Score           : 63.4597
+  Inception Score     : 1.0519 +/- 0.0114
+
+
+[Metrics] Epoch 153
+  Generator Loss      : 15.2192
+  Discriminator Loss  : 0.0816
+  FID Score           : 63.7966
+  Inception Score     : 1.0493 +/- 0.0106
+
+
+[Metrics] Epoch 154
+  Generator Loss      : 15.2298
+  Discriminator Loss  : 0.0809
+  FID Score           : 64.1179
+  Inception Score     : 1.0510 +/- 0.0096
+
+
+[Metrics] Epoch 155
+  Generator Loss      : 15.2720
+  Discriminator Loss  : 0.0806
+  FID Score           : 64.6241
+  Inception Score     : 1.0528 +/- 0.0071
+
+
+[Metrics] Epoch 156
+  Generator Loss      : 15.3138
+  Discriminator Loss  : 0.0805
+  FID Score           : 63.0048
+  Inception Score     : 1.0505 +/- 0.0128
+
+
+[Metrics] Epoch 157
+  Generator Loss      : 15.2222
+  Discriminator Loss  : 0.0818
+  FID Score           : 63.4118
+  Inception Score     : 1.0469 +/- 0.0074
+
+
+[Metrics] Epoch 158
+  Generator Loss      : 15.1968
+  Discriminator Loss  : 0.0797
+  FID Score           : 62.0369
+  Inception Score     : 1.0470 +/- 0.0070
+
+
+[Metrics] Epoch 159
+  Generator Loss      : 15.2342
+  Discriminator Loss  : 0.0812
+  FID Score           : 64.3663
+  Inception Score     : 1.0475 +/- 0.0095
+
+
+[Metrics] Epoch 15
+  Generator Loss      : 12.5556
+  Discriminator Loss  : 0.2096
+  FID Score           : 67.7174
+  Inception Score     : 1.0506 +/- 0.0059
+
+
+[Metrics] Epoch 160
+  Generator Loss      : 15.2433
+  Discriminator Loss  : 0.0808
+  FID Score           : 67.4731
+  Inception Score     : 1.0442 +/- 0.0058
+
+
+[Metrics] Epoch 161
+  Generator Loss      : 15.2802
+  Discriminator Loss  : 0.0798
+  FID Score           : 60.2079
+  Inception Score     : 1.0484 +/- 0.0084
+
+
+[Metrics] Epoch 162
+  Generator Loss      : 15.3169
+  Discriminator Loss  : 0.0802
+  FID Score           : 61.8929
+  Inception Score     : 1.0461 +/- 0.0090
+
+
+[Metrics] Epoch 163
+  Generator Loss      : 15.2329
+  Discriminator Loss  : 0.0791
+  FID Score           : 65.9887
+  Inception Score     : 1.0489 +/- 0.0090
+
+
+[Metrics] Epoch 164
+  Generator Loss      : 15.2067
+  Discriminator Loss  : 0.0808
+  FID Score           : 60.6284
+  Inception Score     : 1.0482 +/- 0.0073
+
+
+[Metrics] Epoch 165
+  Generator Loss      : 15.2103
+  Discriminator Loss  : 0.0786
+  FID Score           : 62.0352
+  Inception Score     : 1.0470 +/- 0.0057
+
+
+[Metrics] Epoch 166
+  Generator Loss      : 15.2690
+  Discriminator Loss  : 0.0786
+  FID Score           : 61.7163
+  Inception Score     : 1.0497 +/- 0.0094
+
+
+[Metrics] Epoch 167
+  Generator Loss      : 15.2918
+  Discriminator Loss  : 0.0787
+  FID Score           : 63.9271
+  Inception Score     : 1.0444 +/- 0.0061
+
+
+[Metrics] Epoch 168
+  Generator Loss      : 15.3436
+  Discriminator Loss  : 0.0772
+  FID Score           : 63.3337
+  Inception Score     : 1.0451 +/- 0.0041
+
+
+[Metrics] Epoch 169
+  Generator Loss      : 15.3442
+  Discriminator Loss  : 0.0783
+  FID Score           : 63.5455
+  Inception Score     : 1.0454 +/- 0.0066
+
+
+[Metrics] Epoch 16
+  Generator Loss      : 12.6205
+  Discriminator Loss  : 0.2013
+  FID Score           : 58.7636
+  Inception Score     : 1.0527 +/- 0.0106
+
+
+[Metrics] Epoch 170
+  Generator Loss      : 15.3267
+  Discriminator Loss  : 0.0773
+  FID Score           : 59.4875
+  Inception Score     : 1.0436 +/- 0.0041
+
+
+[Metrics] Epoch 171
+  Generator Loss      : 15.2826
+  Discriminator Loss  : 0.0778
+  FID Score           : 59.3406
+  Inception Score     : 1.0465 +/- 0.0070
+
+
+[Metrics] Epoch 172
+  Generator Loss      : 15.3239
+  Discriminator Loss  : 0.0766
+  FID Score           : 57.6636
+  Inception Score     : 1.0440 +/- 0.0058
+
+
+[Metrics] Epoch 173
+  Generator Loss      : 15.2944
+  Discriminator Loss  : 0.0774
+  FID Score           : 62.3258
+  Inception Score     : 1.0483 +/- 0.0089
+
+
+[Metrics] Epoch 174
+  Generator Loss      : 15.2860
+  Discriminator Loss  : 0.0773
+  FID Score           : 58.2723
+  Inception Score     : 1.0480 +/- 0.0135
+
+
+[Metrics] Epoch 175
+  Generator Loss      : 15.3594
+  Discriminator Loss  : 0.0751
+  FID Score           : 59.5394
+  Inception Score     : 1.0459 +/- 0.0072
+
+
+[Metrics] Epoch 176
+  Generator Loss      : 15.3660
+  Discriminator Loss  : 0.0780
+  FID Score           : 63.4821
+  Inception Score     : 1.0453 +/- 0.0060
+
+
+[Metrics] Epoch 177
+  Generator Loss      : 15.3382
+  Discriminator Loss  : 0.0767
+  FID Score           : 63.1274
+  Inception Score     : 1.0471 +/- 0.0087
+
+
+[Metrics] Epoch 178
+  Generator Loss      : 15.4415
+  Discriminator Loss  : 0.0747
+  FID Score           : 63.1815
+  Inception Score     : 1.0485 +/- 0.0098
+
+
+[Metrics] Epoch 179
+  Generator Loss      : 15.4046
+  Discriminator Loss  : 0.0769
+  FID Score           : 60.9544
+  Inception Score     : 1.0475 +/- 0.0072
+
+
+[Metrics] Epoch 17
+  Generator Loss      : 12.7732
+  Discriminator Loss  : 0.1898
+  FID Score           : 69.7720
+  Inception Score     : 1.0561 +/- 0.0104
+
+
+[Metrics] Epoch 180
+  Generator Loss      : 15.4608
+  Discriminator Loss  : 0.0757
+  FID Score           : 59.1793
+  Inception Score     : 1.0486 +/- 0.0081
+
+
+[Metrics] Epoch 181
+  Generator Loss      : 15.4176
+  Discriminator Loss  : 0.0756
+  FID Score           : 65.2111
+  Inception Score     : 1.0487 +/- 0.0076
+
+
+[Metrics] Epoch 182
+  Generator Loss      : 15.4700
+  Discriminator Loss  : 0.0750
+  FID Score           : 64.7493
+  Inception Score     : 1.0470 +/- 0.0106
+
+
+[Metrics] Epoch 183
+  Generator Loss      : 15.6017
+  Discriminator Loss  : 0.0734
+  FID Score           : 60.7166
+  Inception Score     : 1.0489 +/- 0.0080
+
+
+[Metrics] Epoch 184
+  Generator Loss      : 15.5183
+  Discriminator Loss  : 0.0755
+  FID Score           : 62.7854
+  Inception Score     : 1.0478 +/- 0.0075
+
+
+[Metrics] Epoch 185
+  Generator Loss      : 15.5485
+  Discriminator Loss  : 0.0746
+  FID Score           : 60.0532
+  Inception Score     : 1.0454 +/- 0.0071
+
+
+[Metrics] Epoch 186
+  Generator Loss      : 15.4501
+  Discriminator Loss  : 0.0748
+  FID Score           : 59.5190
+  Inception Score     : 1.0439 +/- 0.0050
+
+
+[Metrics] Epoch 187
+  Generator Loss      : 15.4871
+  Discriminator Loss  : 0.0727
+  FID Score           : 60.5973
+  Inception Score     : 1.0445 +/- 0.0052
+
+
+[Metrics] Epoch 188
+  Generator Loss      : 15.4181
+  Discriminator Loss  : 0.0743
+  FID Score           : 62.5705
+  Inception Score     : 1.0443 +/- 0.0054
+
+
+[Metrics] Epoch 189
+  Generator Loss      : 15.5909
+  Discriminator Loss  : 0.0738
+  FID Score           : 64.3728
+  Inception Score     : 1.0468 +/- 0.0071
+
+
+[Metrics] Epoch 18
+  Generator Loss      : 13.0757
+  Discriminator Loss  : 0.1730
+  FID Score           : 62.4423
+  Inception Score     : 1.0565 +/- 0.0113
+
+
+[Metrics] Epoch 190
+  Generator Loss      : 15.6533
+  Discriminator Loss  : 0.0737
+  FID Score           : 61.2910
+  Inception Score     : 1.0456 +/- 0.0063
+
+
+[Metrics] Epoch 191
+  Generator Loss      : 15.6780
+  Discriminator Loss  : 0.0732
+  FID Score           : 63.2797
+  Inception Score     : 1.0441 +/- 0.0065
+
+
+[Metrics] Epoch 192
+  Generator Loss      : 15.7430
+  Discriminator Loss  : 0.0718
+  FID Score           : 61.2165
+  Inception Score     : 1.0448 +/- 0.0059
+
+
+[Metrics] Epoch 193
+  Generator Loss      : 15.7585
+  Discriminator Loss  : 0.0716
+  FID Score           : 61.3325
+  Inception Score     : 1.0453 +/- 0.0086
+
+
+[Metrics] Epoch 194
+  Generator Loss      : 15.8243
+  Discriminator Loss  : 0.0705
+  FID Score           : 64.0139
+  Inception Score     : 1.0443 +/- 0.0046
+
+
+[Metrics] Epoch 195
+  Generator Loss      : 15.9117
+  Discriminator Loss  : 0.0710
+  FID Score           : 66.5634
+  Inception Score     : 1.0484 +/- 0.0072
+
+
+[Metrics] Epoch 196
+  Generator Loss      : 15.7108
+  Discriminator Loss  : 0.0720
+  FID Score           : 63.8839
+  Inception Score     : 1.0463 +/- 0.0071
+
+
+[Metrics] Epoch 197
+  Generator Loss      : 15.8527
+  Discriminator Loss  : 0.0708
+  FID Score           : 63.5912
+  Inception Score     : 1.0447 +/- 0.0083
+
+
+[Metrics] Epoch 198
+  Generator Loss      : 15.7659
+  Discriminator Loss  : 0.0707
+  FID Score           : 66.4462
+  Inception Score     : 1.0470 +/- 0.0071
+
+
+[Metrics] Epoch 199
+  Generator Loss      : 15.7155
+  Discriminator Loss  : 0.0706
+  FID Score           : 63.2185
+  Inception Score     : 1.0470 +/- 0.0092
+
+
+[Metrics] Epoch 19
+  Generator Loss      : 13.6005
+  Discriminator Loss  : 0.1558
+  FID Score           : 63.5846
+  Inception Score     : 1.0565 +/- 0.0128
+
+
+[Metrics] Epoch 1
+  Generator Loss      : 17.1823
+  Discriminator Loss  : 0.4731
+  FID Score           : 154.7321
+  Inception Score     : 1.0477 +/- 0.0042
+
+
+[Metrics] Epoch 200
+  Generator Loss      : 15.6953
+  Discriminator Loss  : 0.0707
+  FID Score           : 61.4678
+  Inception Score     : 1.0459 +/- 0.0074
+
+
+[Metrics] Epoch 20
+  Generator Loss      : 13.6699
+  Discriminator Loss  : 0.1503
+  FID Score           : 66.0626
+  Inception Score     : 1.0515 +/- 0.0145
+
+
+[Metrics] Epoch 21
+  Generator Loss      : 13.6370
+  Discriminator Loss  : 0.1476
+  FID Score           : 61.0175
+  Inception Score     : 1.0533 +/- 0.0144
+
+
+[Metrics] Epoch 22
+  Generator Loss      : 13.5817
+  Discriminator Loss  : 0.1471
+  FID Score           : 62.0868
+  Inception Score     : 1.0494 +/- 0.0117
+
+
+[Metrics] Epoch 23
+  Generator Loss      : 13.5133
+  Discriminator Loss  : 0.1467
+  FID Score           : 66.2818
+  Inception Score     : 1.0514 +/- 0.0111
+
+
+[Metrics] Epoch 24
+  Generator Loss      : 13.5739
+  Discriminator Loss  : 0.1445
+  FID Score           : 66.0162
+  Inception Score     : 1.0510 +/- 0.0127
+
+
+[Metrics] Epoch 25
+  Generator Loss      : 13.6019
+  Discriminator Loss  : 0.1417
+  FID Score           : 61.4157
+  Inception Score     : 1.0445 +/- 0.0087
+
+
+[Metrics] Epoch 26
+  Generator Loss      : 13.6917
+  Discriminator Loss  : 0.1379
+  FID Score           : 61.6286
+  Inception Score     : 1.0498 +/- 0.0129
+
+
+[Metrics] Epoch 27
+  Generator Loss      : 13.6989
+  Discriminator Loss  : 0.1356
+  FID Score           : 61.0073
+  Inception Score     : 1.0477 +/- 0.0134
+
+
+[Metrics] Epoch 28
+  Generator Loss      : 13.7316
+  Discriminator Loss  : 0.1350
+  FID Score           : 62.0176
+  Inception Score     : 1.0466 +/- 0.0110
+
+
+[Metrics] Epoch 29
+  Generator Loss      : 13.7854
+  Discriminator Loss  : 0.1322
+  FID Score           : 63.2031
+  Inception Score     : 1.0483 +/- 0.0088
+
+
+[Metrics] Epoch 2
+  Generator Loss      : 15.5300
+  Discriminator Loss  : 0.3392
+  FID Score           : 123.0408
+  Inception Score     : 1.0439 +/- 0.0038
+
+
+[Metrics] Epoch 30
+  Generator Loss      : 13.7803
+  Discriminator Loss  : 0.1300
+  FID Score           : 62.7251
+  Inception Score     : 1.0486 +/- 0.0112
+
+
+[Metrics] Epoch 31
+  Generator Loss      : 13.8398
+  Discriminator Loss  : 0.1294
+  FID Score           : 60.1690
+  Inception Score     : 1.0457 +/- 0.0075
+
+
+[Metrics] Epoch 32
+  Generator Loss      : 13.8648
+  Discriminator Loss  : 0.1275
+  FID Score           : 57.5497
+  Inception Score     : 1.0456 +/- 0.0080
+
+
+[Metrics] Epoch 33
+  Generator Loss      : 13.8364
+  Discriminator Loss  : 0.1262
+  FID Score           : 60.6508
+  Inception Score     : 1.0442 +/- 0.0083
+
+
+[Metrics] Epoch 34
+  Generator Loss      : 13.9081
+  Discriminator Loss  : 0.1256
+  FID Score           : 62.0206
+  Inception Score     : 1.0446 +/- 0.0071
+
+
+[Metrics] Epoch 35
+  Generator Loss      : 13.8386
+  Discriminator Loss  : 0.1241
+  FID Score           : 61.9923
+  Inception Score     : 1.0500 +/- 0.0087
+
+
+[Metrics] Epoch 36
+  Generator Loss      : 13.9102
+  Discriminator Loss  : 0.1231
+  FID Score           : 56.7164
+  Inception Score     : 1.0474 +/- 0.0106
+
+
+[Metrics] Epoch 37
+  Generator Loss      : 13.9832
+  Discriminator Loss  : 0.1206
+  FID Score           : 60.9197
+  Inception Score     : 1.0474 +/- 0.0090
+
+
+[Metrics] Epoch 38
+  Generator Loss      : 13.9507
+  Discriminator Loss  : 0.1193
+  FID Score           : 57.8520
+  Inception Score     : 1.0452 +/- 0.0078
+
+
+[Metrics] Epoch 39
+  Generator Loss      : 14.0083
+  Discriminator Loss  : 0.1186
+  FID Score           : 62.5125
+  Inception Score     : 1.0499 +/- 0.0115
+
+
+[Metrics] Epoch 3
+  Generator Loss      : 14.7019
+  Discriminator Loss  : 0.3264
+  FID Score           : 111.1743
+  Inception Score     : 1.0489 +/- 0.0051
+
+
+[Metrics] Epoch 40
+  Generator Loss      : 14.0320
+  Discriminator Loss  : 0.1175
+  FID Score           : 57.8454
+  Inception Score     : 1.0488 +/- 0.0087
+
+
+[Metrics] Epoch 41
+  Generator Loss      : 14.1856
+  Discriminator Loss  : 0.1154
+  FID Score           : 64.3552
+  Inception Score     : 1.0487 +/- 0.0099
+
+
+[Metrics] Epoch 42
+  Generator Loss      : 14.2034
+  Discriminator Loss  : 0.1143
+  FID Score           : 61.4803
+  Inception Score     : 1.0511 +/- 0.0103
+
+
+[Metrics] Epoch 43
+  Generator Loss      : 14.2762
+  Discriminator Loss  : 0.1109
+  FID Score           : 58.2554
+  Inception Score     : 1.0509 +/- 0.0104
+
+
+[Metrics] Epoch 44
+  Generator Loss      : 14.5009
+  Discriminator Loss  : 0.1099
+  FID Score           : 63.4975
+  Inception Score     : 1.0495 +/- 0.0086
+
+
+[Metrics] Epoch 45
+  Generator Loss      : 14.4604
+  Discriminator Loss  : 0.1076
+  FID Score           : 57.1545
+  Inception Score     : 1.0481 +/- 0.0078
+
+
+[Metrics] Epoch 46
+  Generator Loss      : 14.3410
+  Discriminator Loss  : 0.1082
+  FID Score           : 59.5770
+  Inception Score     : 1.0518 +/- 0.0096
+
+
+[Metrics] Epoch 47
+  Generator Loss      : 14.4533
+  Discriminator Loss  : 0.1062
+  FID Score           : 61.0862
+  Inception Score     : 1.0465 +/- 0.0080
+
+
+[Metrics] Epoch 48
+  Generator Loss      : 14.6875
+  Discriminator Loss  : 0.1059
+  FID Score           : 62.6741
+  Inception Score     : 1.0518 +/- 0.0150
+
+
+[Metrics] Epoch 49
+  Generator Loss      : 14.4681
+  Discriminator Loss  : 0.1043
+  FID Score           : 66.1560
+  Inception Score     : 1.0493 +/- 0.0108
+
+
+[Metrics] Epoch 4
+  Generator Loss      : 14.1535
+  Discriminator Loss  : 0.3141
+  FID Score           : 91.6212
+  Inception Score     : 1.0494 +/- 0.0059
+
+
+[Metrics] Epoch 50
+  Generator Loss      : 14.6108
+  Discriminator Loss  : 0.1031
+  FID Score           : 58.3437
+  Inception Score     : 1.0466 +/- 0.0076
+
+
+[Metrics] Epoch 51
+  Generator Loss      : 14.4963
+  Discriminator Loss  : 0.1024
+  FID Score           : 62.3774
+  Inception Score     : 1.0494 +/- 0.0106
+
+
+[Metrics] Epoch 52
+  Generator Loss      : 14.5932
+  Discriminator Loss  : 0.1020
+  FID Score           : 62.9642
+  Inception Score     : 1.0496 +/- 0.0053
+
+
+[Metrics] Epoch 53
+  Generator Loss      : 14.4668
+  Discriminator Loss  : 0.1032
+  FID Score           : 62.2216
+  Inception Score     : 1.0502 +/- 0.0089
+
+
+[Metrics] Epoch 54
+  Generator Loss      : 14.4461
+  Discriminator Loss  : 0.1029
+  FID Score           : 66.9345
+  Inception Score     : 1.0487 +/- 0.0056
+
+
+[Metrics] Epoch 55
+  Generator Loss      : 14.5830
+  Discriminator Loss  : 0.1011
+  FID Score           : 62.0137
+  Inception Score     : 1.0465 +/- 0.0076
+
+
+[Metrics] Epoch 56
+  Generator Loss      : 14.6622
+  Discriminator Loss  : 0.1008
+  FID Score           : 58.2771
+  Inception Score     : 1.0505 +/- 0.0095
+
+
+[Metrics] Epoch 57
+  Generator Loss      : 15.1478
+  Discriminator Loss  : 0.0981
+  FID Score           : 59.6171
+  Inception Score     : 1.0489 +/- 0.0092
+
+
+[Metrics] Epoch 58
+  Generator Loss      : 14.9191
+  Discriminator Loss  : 0.0996
+  FID Score           : 60.5783
+  Inception Score     : 1.0478 +/- 0.0087
+
+
+[Metrics] Epoch 59
+  Generator Loss      : 15.0300
+  Discriminator Loss  : 0.0978
+  FID Score           : 61.6997
+  Inception Score     : 1.0471 +/- 0.0090
+
+
+[Metrics] Epoch 5
+  Generator Loss      : 13.7107
+  Discriminator Loss  : 0.3125
+  FID Score           : 82.4477
+  Inception Score     : 1.0485 +/- 0.0055
+
+
+[Metrics] Epoch 60
+  Generator Loss      : 15.4909
+  Discriminator Loss  : 0.0951
+  FID Score           : 60.3826
+  Inception Score     : 1.0470 +/- 0.0067
+
+
+[Metrics] Epoch 61
+  Generator Loss      : 15.0456
+  Discriminator Loss  : 0.0959
+  FID Score           : 61.0125
+  Inception Score     : 1.0504 +/- 0.0072
+
+
+[Metrics] Epoch 62
+  Generator Loss      : 15.2119
+  Discriminator Loss  : 0.0975
+  FID Score           : 58.1120
+  Inception Score     : 1.0481 +/- 0.0074
+
+
+[Metrics] Epoch 63
+  Generator Loss      : 14.7909
+  Discriminator Loss  : 0.0966
+  FID Score           : 59.0917
+  Inception Score     : 1.0499 +/- 0.0083
+
+
+[Metrics] Epoch 64
+  Generator Loss      : 14.6645
+  Discriminator Loss  : 0.0989
+  FID Score           : 59.3779
+  Inception Score     : 1.0491 +/- 0.0107
+
+
+[Metrics] Epoch 65
+  Generator Loss      : 14.6265
+  Discriminator Loss  : 0.0997
+  FID Score           : 58.0087
+  Inception Score     : 1.0479 +/- 0.0063
+
+
+[Metrics] Epoch 66
+  Generator Loss      : 14.5358
+  Discriminator Loss  : 0.0985
+  FID Score           : 57.0242
+  Inception Score     : 1.0459 +/- 0.0066
+
+
+[Metrics] Epoch 67
+  Generator Loss      : 14.6746
+  Discriminator Loss  : 0.0986
+  FID Score           : 60.9351
+  Inception Score     : 1.0470 +/- 0.0080
+
+
+[Metrics] Epoch 68
+  Generator Loss      : 15.1012
+  Discriminator Loss  : 0.0968
+  FID Score           : 62.8329
+  Inception Score     : 1.0469 +/- 0.0064
+
+
+[Metrics] Epoch 69
+  Generator Loss      : 15.6552
+  Discriminator Loss  : 0.0922
+  FID Score           : 62.7784
+  Inception Score     : 1.0482 +/- 0.0094
+
+
+[Metrics] Epoch 6
+  Generator Loss      : 13.3419
+  Discriminator Loss  : 0.3090
+  FID Score           : 74.0584
+  Inception Score     : 1.0490 +/- 0.0046
+
+
+[Metrics] Epoch 70
+  Generator Loss      : 15.2765
+  Discriminator Loss  : 0.0941
+  FID Score           : 62.3572
+  Inception Score     : 1.0497 +/- 0.0134
+
+
+[Metrics] Epoch 71
+  Generator Loss      : 14.9313
+  Discriminator Loss  : 0.0961
+  FID Score           : 59.5054
+  Inception Score     : 1.0487 +/- 0.0121
+
+
+[Metrics] Epoch 72
+  Generator Loss      : 14.7616
+  Discriminator Loss  : 0.0952
+  FID Score           : 61.5509
+  Inception Score     : 1.0499 +/- 0.0092
+
+
+[Metrics] Epoch 73
+  Generator Loss      : 14.6394
+  Discriminator Loss  : 0.0964
+  FID Score           : 59.1707
+  Inception Score     : 1.0454 +/- 0.0086
+
+
+[Metrics] Epoch 74
+  Generator Loss      : 14.6977
+  Discriminator Loss  : 0.0966
+  FID Score           : 59.7467
+  Inception Score     : 1.0444 +/- 0.0052
+
+
+[Metrics] Epoch 75
+  Generator Loss      : 14.7480
+  Discriminator Loss  : 0.0977
+  FID Score           : 58.5660
+  Inception Score     : 1.0447 +/- 0.0092
+
+
+[Metrics] Epoch 76
+  Generator Loss      : 14.9069
+  Discriminator Loss  : 0.0967
+  FID Score           : 61.9063
+  Inception Score     : 1.0450 +/- 0.0108
+
+
+[Metrics] Epoch 77
+  Generator Loss      : 14.8284
+  Discriminator Loss  : 0.0949
+  FID Score           : 62.6936
+  Inception Score     : 1.0505 +/- 0.0088
+
+
+[Metrics] Epoch 78
+  Generator Loss      : 14.6836
+  Discriminator Loss  : 0.0961
+  FID Score           : 54.2210
+  Inception Score     : 1.0454 +/- 0.0078
+
+
+[Metrics] Epoch 79
+  Generator Loss      : 14.5749
+  Discriminator Loss  : 0.0968
+  FID Score           : 59.0318
+  Inception Score     : 1.0480 +/- 0.0091
+
+
+[Metrics] Epoch 7
+  Generator Loss      : 13.0281
+  Discriminator Loss  : 0.3069
+  FID Score           : 75.3690
+  Inception Score     : 1.0503 +/- 0.0065
+
+
+[Metrics] Epoch 80
+  Generator Loss      : 14.6268
+  Discriminator Loss  : 0.0968
+  FID Score           : 56.6140
+  Inception Score     : 1.0462 +/- 0.0054
+
+
+[Metrics] Epoch 81
+  Generator Loss      : 14.5281
+  Discriminator Loss  : 0.0972
+  FID Score           : 55.6173
+  Inception Score     : 1.0476 +/- 0.0088
+
+
+[Metrics] Epoch 82
+  Generator Loss      : 14.6046
+  Discriminator Loss  : 0.0961
+  FID Score           : 56.9763
+  Inception Score     : 1.0502 +/- 0.0095
+
+
+[Metrics] Epoch 83
+  Generator Loss      : 14.5395
+  Discriminator Loss  : 0.0973
+  FID Score           : 58.8442
+  Inception Score     : 1.0513 +/- 0.0120
+
+
+[Metrics] Epoch 84
+  Generator Loss      : 14.4634
+  Discriminator Loss  : 0.0971
+  FID Score           : 58.0388
+  Inception Score     : 1.0475 +/- 0.0091
+
+
+[Metrics] Epoch 85
+  Generator Loss      : 14.6401
+  Discriminator Loss  : 0.0973
+  FID Score           : 63.9459
+  Inception Score     : 1.0500 +/- 0.0137
+
+
+[Metrics] Epoch 86
+  Generator Loss      : 14.6111
+  Discriminator Loss  : 0.0973
+  FID Score           : 60.1643
+  Inception Score     : 1.0539 +/- 0.0170
+
+
+[Metrics] Epoch 87
+  Generator Loss      : 14.7297
+  Discriminator Loss  : 0.0965
+  FID Score           : 59.3240
+  Inception Score     : 1.0490 +/- 0.0123
+
+
+[Metrics] Epoch 88
+  Generator Loss      : 14.7190
+  Discriminator Loss  : 0.0960
+  FID Score           : 61.6321
+  Inception Score     : 1.0483 +/- 0.0056
+
+
+[Metrics] Epoch 89
+  Generator Loss      : 14.7445
+  Discriminator Loss  : 0.0964
+  FID Score           : 64.0296
+  Inception Score     : 1.0493 +/- 0.0072
+
+
+[Metrics] Epoch 8
+  Generator Loss      : 12.7427
+  Discriminator Loss  : 0.3036
+  FID Score           : 67.9895
+  Inception Score     : 1.0444 +/- 0.0062
+
+
+[Metrics] Epoch 90
+  Generator Loss      : 14.7011
+  Discriminator Loss  : 0.0958
+  FID Score           : 60.8364
+  Inception Score     : 1.0503 +/- 0.0101
+
+
+[Metrics] Epoch 91
+  Generator Loss      : 14.6482
+  Discriminator Loss  : 0.0944
+  FID Score           : 61.7160
+  Inception Score     : 1.0543 +/- 0.0179
+
+
+[Metrics] Epoch 92
+  Generator Loss      : 14.6979
+  Discriminator Loss  : 0.0952
+  FID Score           : 62.2355
+  Inception Score     : 1.0523 +/- 0.0149
+
+
+[Metrics] Epoch 93
+  Generator Loss      : 15.0067
+  Discriminator Loss  : 0.0934
+  FID Score           : 59.0580
+  Inception Score     : 1.0479 +/- 0.0109
+
+
+[Metrics] Epoch 94
+  Generator Loss      : 15.3760
+  Discriminator Loss  : 0.0905
+  FID Score           : 65.4781
+  Inception Score     : 1.0433 +/- 0.0086
+
+
+[Metrics] Epoch 95
+  Generator Loss      : 15.7020
+  Discriminator Loss  : 0.0859
+  FID Score           : 62.0343
+  Inception Score     : 1.0491 +/- 0.0141
+
+
+[Metrics] Epoch 96
+  Generator Loss      : 15.0755
+  Discriminator Loss  : 0.0899
+  FID Score           : 60.3077
+  Inception Score     : 1.0458 +/- 0.0098
+
+
+[Metrics] Epoch 97
+  Generator Loss      : 14.8812
+  Discriminator Loss  : 0.0901
+  FID Score           : 64.2411
+  Inception Score     : 1.0463 +/- 0.0117
+
+
+[Metrics] Epoch 98
+  Generator Loss      : 14.7674
+  Discriminator Loss  : 0.0908
+  FID Score           : 62.4377
+  Inception Score     : 1.0482 +/- 0.0119
+
+
+[Metrics] Epoch 99
+  Generator Loss      : 14.7392
+  Discriminator Loss  : 0.0910
+  FID Score           : 60.5334
+  Inception Score     : 1.0467 +/- 0.0101
+
+
+[Metrics] Epoch 9
+  Generator Loss      : 12.5304
+  Discriminator Loss  : 0.2958
+  FID Score           : 61.7542
+  Inception Score     : 1.0479 +/- 0.0073
+
