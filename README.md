@@ -41,3 +41,22 @@ This project explores potential solutions for real-world problems:
 * Investigate a single, multi-task GAN to perform all three steps simultaneously.
 * Optimize the models for real-time application (e.g., live security feeds).
 * Apply the multi-stage pipeline concept to other data types, such as video or 3D models.
+
+## References
+
+[1] I. J. Goodfellow et al., “Generative Adversarial Networks,” Arxiv, Jun. 2014, doi: https://doi.org/10.48550/arxiv.1406.2661.
+
+[2] X. Mao, Q. Li, H. Xie, R. Y. K. Lau, Z. Wang, and S. P. Smolley, “Least Squares Generative Adversarial Networks,” arXiv.org, Apr. 05, 2017. https://arxiv.org/abs/1611.04076
+
+[3] J. C. Johnson, Alexandre Alahi, and L. Fei-Fei, “Perceptual Losses for Real-Time Style Transfer and Super-Resolution,” arXiv (Cornell University), Mar. 2016, doi: https://doi.org/10.48550/arxiv.1603.08155.
+
+[4] Zhou Wang, A. C. Bovik, H. R. Sheikh and E. P. Simoncelli, "Image quality assessment: from error visibility to structural similarity," in IEEE Transactions on Image Processing, vol. 13, no. 4, pp. 600-612, April 2004, doi: https://doi.org/10.1109/TIP.2003.819861.
+
+[5] X. Wang et al., “ESRGAN: Enhanced Super-Resolution Generative Adversarial Networks,” Sep. 2018, doi: https://doi.org/10.48550/arxiv.1809.00219.
+
+[6] Federico Di Mattia, P. Galeone, Michele De Simoni, and E. Ghelfi, “A Survey on GANs for Anomaly Detection,” arXiv (Cornell University), Jan. 2019, doi: https://doi.org/10.48550/arxiv.1906.11632.
+
+[7] A. Paszke et al., “PyTorch: An Imperative Style, High-Performance Deep Learning Library,” arXiv (Cornell University), Dec. 2019, doi: https://doi.org/10.48550/arxiv.1912.01703.
+
+‌
+
