@@ -223,8 +223,8 @@ class AIImageProcessorApp:
         self.anomaly_heatmap: Optional[torch.Tensor] = None 
         
         # Anomaly Classification Constants (Updated per user request)
-        self.ANOMALY_MEAN_NORMAL = tk.DoubleVar(value=370.0)
-        self.ANOMALY_MEAN_ANOMALY = tk.DoubleVar(value=566.0)
+        self.ANOMALY_MEAN_NORMAL = tk.DoubleVar(value=100.85)
+        self.ANOMALY_MEAN_ANOMALY = tk.DoubleVar(value=292.62)
         
         # Calculate derived values dynamically
         self.ANOMALY_SEPARATION = self.ANOMALY_MEAN_ANOMALY.get() - self.ANOMALY_MEAN_NORMAL.get() 
