@@ -1,0 +1,21 @@
+# Dataset License
+
+This repository includes the use of the following dataset: -
+
+Dataset Name: Edges2Shoes Dataset (Obtained from UC Berkeley's official directory).
+
+Dataset Source: https://efrosgans.eecs.berkeley.edu/pix2pix/datasets/edges2shoes.tar.gz
+
+Citation: -
+
+https://arxiv.org/abs/1611.07004
+
+@inproceedings{isola2017image,
+  title={Image-to-image translation with conditional adversarial networks},
+  author={Isola, Phillip and Zhu, Jun-Yan and Zhou, Tinghui and Efros, Alexei A},
+  booktitle={Proceedings of the IEEE conference on computer vision and pattern recognition},
+  pages={1125--1134},
+  year={2017}
+}
+
+**Note**: This applies only to the dataset. The source code and other resources provided in this repository are covered by a separate license provided in the repository itself.
