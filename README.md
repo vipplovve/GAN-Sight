@@ -1,7 +1,7 @@
 # 👁️ GAN-Sight: Multi-Stage Generative Platform for Visual Analysis
 
 ## 💡 Project Overview
-**GAN-Sight** is a sophisticated, research-oriented deep learning platform that implements a sequential pipeline of **three distinct Generative Adversarial Networks (GANs)** to perform visual enhancement, translation, and automated anomaly detection.
+**GAN-Sight** is a sophisticated, deep learning application that implements a sequential pipeline of **three distinct Generative Adversarial Networks (GANs)** to perform visual enhancement, translation, and automated anomaly detection.
 
 It demonstrates how a multi-stage generative process can create a robust environment for detecting anomalies in high-resolution, synthesized images.
 
@@ -26,14 +26,6 @@ The system automatically processes a low-fidelity input image through the follow
 * **Creative Translation:** Transforms low-fidelity inputs (sketches, diagrams) into detailed, photorealistic images.
 * **Image Enhancement:** Automatic quality improvement through super-resolution, resulting in sharper and richer visuals.
 * **Automated Integrity Check:** Provides a final high-resolution image with an **overlaid heatmap**, highlighting detected anomalies or flaws.
-
----
-
-## 🎯 Use Cases
-This project explores potential solutions for real-world problems:
-* **Manufacturing Quality Control:** Automating product defect inspection.
-* **Architectural Design:** Translating simple sketches into photorealistic renderings for flaw checks.
-* **Digital Forensics:** Enhancing low-quality media for inconsistency and tampering verification.
 
 ---
 
